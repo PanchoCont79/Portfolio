@@ -28,7 +28,7 @@ header .logo {
 
 nav ul {
   display: inline-block;
-  float: right;
+  /*float: right;*/
   list-style: none;
 }
 
