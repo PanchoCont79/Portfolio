@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Portfolio</title>
+    <link rel="stylesheet" href="Graf.css">
+    <script src="codigo.js"></script>
+</head>
+<body>
+      <header>
+    <nav>
+      <h2 class="logo">Mi Portfolio</h2>
+      <ul>
+        <li><a href="#presentacion">Inicio</a></li>
+        <li><a href="#informacion">Información</a></li>
+        <li><a href="#conocimientos">Conocimientos</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#redes">Redes</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+  <section id="presentacion" class="hero">
+    <img src="perfil.jpg" alt="Foto personal" class="foto-perfil">
+    <h1>Francisco</h1>
+    <p>Soy estudiante de la tecnicatura en programacion y me apasiona el <strong>Diseño web</strong>. </p>
+
+    <div class="botones-circulares">
+      <a href="#informacion" class="btn-circular verde">Info</a>
+      <a href="#conocimientos" class="btn-circular naranja">Skills</a>
+      <a href="#proyectos" class="btn-circular celeste">Proyectos</a>
+      <a href="#contacto" class="btn-circular gris">Contacto</a>
+    </div>
+  </section>
+
+  <!-- Información -->
+  <section id="informacion" class="seccion">
+    <h2>Sobre mí</h2>
+    <p>Tengo 26 años y soy de Pinamar. Actualmente estudio programacion pero laburo como instructor/piloto 
+        off road hace mas de 5 años.  
+    </p>
+  </section>
+
+  <!-- Conocimientos -->
+  <section id="conocimientos" class="seccion">
+    <h2>Conocimientos</h2>
+    <div class="skills">
+      <span>HTML</span>
+      <span>CSS</span>
+      <span>JavaScript</span>
+      <span>C++</span>
+      <span>C#</span>
+    </div>
+  </section>
+
+  <!-- Proyectos -->
+  <section id="proyectos" class="seccion">
+    <h2>Proyectos</h2>
+    <div class="grid-proyectos">
+      <div class="proyecto">
+        <h3>Proyecto 1</h3>
+        <p>Descripcion .....</p>
+        <a href="#">Ver más</a>
+      </div>
+      <div class="proyecto">
+        <h3>Proyecto 2</h3>
+        <p>Descripcion ....</p>
+        <a href="#">Ver más</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Redes -->
+  <section id="redes" class="seccion">
+    <h2>Redes Sociales</h2>
+    <div class="redes">
+      <a href="https://github.com/PanchoCont79" target="_blank">GitHub</a>
+      <a href="https://www.linkedin.com/in/francisco-contreras-02922318a/" target="_blank">LinkedIn</a>
+      <a href="https://www.instagram.com/panchocont79/" target="_blank">Instagram</a>
+    </div>
+  </section>
+
+  <!-- Contacto -->
+  <section id="contacto" class="seccion">
+    <h2>Contacto</h2>
+    <form id="form-contacto">
+      <input type="text" placeholder="Tu nombre" required>
+      <input type="email" placeholder="Tu correo" required>
+      <textarea placeholder="Escribe tu mensaje..." required></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Francisco Contreras - Portfolio</p>
+  </footer>
+
+    
+</body>
+</html>
